@@ -1,7 +1,7 @@
 Markdown
 # Laboratorio Final CENGOTEC - Automatización con Playwright
 
-Este proyecto implementa un suite de pruebas automatizadas utilizando **Playwright** y **Pytest** para verificar la funcionalidad de la tienda `https://storedemo.testdino.com/`.
+Este proyecto implementa una suite de pruebas automatizadas utilizando **Playwright** y **Pytest** para verificar la funcionalidad de la tienda [https://storedemo.testdino.com/](https://storedemo.testdino.com/).
 
 ## Configuración del entorno (Instalación desde cero)
 
@@ -17,14 +17,13 @@ python -m venv venv
 # Activar en Windows
 .\venv\Scripts\activate
 2. Instalar dependencias
-Instala los frameworks de pruebas y el generador de reportes:
+Instala todas las librerías necesarias utilizando el archivo de requerimientos:
 
 Bash
-pip install playwright pytest pytest-playwright pytest-html
-3. Instalar navegadores de Playwright
-Descarga los binarios necesarios para ejecutar los navegadores:
+# Instalar dependencias
+pip install -r requirements.txt
 
-Bash
+# Instalar los navegadores de Playwright
 playwright install
 Ejecución de pruebas
 Ejecutar todas las pruebas
@@ -37,13 +36,16 @@ Para generar el reporte visual requerido en el laboratorio:
 
 Bash
 pytest --html=report.html
-Nota: Una vez ejecutado el comando anterior, busca el archivo report.html que se generó en la carpeta raíz de tu proyecto y ábrelo con cualquier navegador (Chrome, Edge, etc.) para ver los resultados.
+Nota: Una vez ejecutado el comando, busca el archivo report.html que se generó en la carpeta raíz y ábrelo con cualquier navegador.
 
 Estructura del Proyecto
 pages/: Contiene las clases de los objetos de página (Page Object Model).
 
 test/: Contiene los archivos de prueba (test_*.py).
 
-report.html: Reporte generado tras la ejecución de las pruebas.
-
 pytest.ini: Archivo de configuración de Pytest.
+
+Evidencias
+Planeación: El documento Casos de Prueba.pdf (o el formato correspondiente) en la raíz del repositorio contiene la planeación de los 13 casos de prueba requeridos.
+
+Resultados: El archivo report.html sirve como evidencia de la ejecución exitosa de la suite de pruebas.
