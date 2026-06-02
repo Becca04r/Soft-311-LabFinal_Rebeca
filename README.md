@@ -1,4 +1,4 @@
-Markdown
+<!-- Markdown
 # Laboratorio Final CENGOTEC - Automatización con Playwright
 
 Este proyecto implementa una suite de pruebas automatizadas utilizando **Playwright** y **Pytest** para verificar la funcionalidad de la tienda [https://storedemo.testdino.com/](https://storedemo.testdino.com/).
@@ -48,4 +48,4 @@ pytest.ini: Archivo de configuración de Pytest.
 Evidencias
 Planeación: El documento Casos de Prueba.pdf (o el formato correspondiente) en la raíz del repositorio contiene la planeación de los 13 casos de prueba requeridos.
 
-Resultados: El archivo report.html sirve como evidencia de la ejecución exitosa de la suite de pruebas.
+Resultados: El archivo report.html sirve como evidencia de la ejecución exitosa de la suite de pruebas. -->
